@@ -1,2 +1,1 @@
-# blocnot
-gorilka
+# Blocnot-
